@@ -1,0 +1,15 @@
+{
+  "description": "Purrfect Café — a cozy cat card duel: befriend 3 café cats with a growing deck of treats, toys and comforts",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "license": "MIT",
+  "name": "purrfect-cafe-card-duel",
+  "private": true,
+  "scripts": {
+    "build": "node main.ts",
+    "start": "node -e \"const h=require('http'),f=require('fs'),p=require('path');h.createServer((q,r)=>{const fp=p.join('game',q.url==='/'?'index.html':q.url);f.readFile(fp,(e,d)=>{if(e){r.writeHead(404);r.end()}else{r.writeHead(200,{'Content-Type':'text/html'});r.end(d)}})}).listen(5189,()=>console.log('Purrfect Café at http://localhost:5189'))\""
+  },
+  "version": "1.0.0",
+  "type": "module"
+}
